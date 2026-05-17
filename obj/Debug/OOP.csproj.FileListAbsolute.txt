@@ -1,0 +1,14 @@
+C:\Users\hafsa\source\repos\OOP\bin\Debug\OOP.exe.config
+C:\Users\hafsa\source\repos\OOP\bin\Debug\OOP.exe
+C:\Users\hafsa\source\repos\OOP\bin\Debug\OOP.pdb
+C:\Users\hafsa\source\repos\OOP\obj\Debug\OOP.csproj.AssemblyReference.cache
+C:\Users\hafsa\source\repos\OOP\obj\Debug\OOP.Properties.Resources.resources
+C:\Users\hafsa\source\repos\OOP\obj\Debug\OOP.csproj.GenerateResource.cache
+C:\Users\hafsa\source\repos\OOP\obj\Debug\OOP.csproj.CoreCompileInputs.cache
+C:\Users\hafsa\source\repos\OOP\obj\Debug\OOP.exe
+C:\Users\hafsa\source\repos\OOP\obj\Debug\OOP.pdb
+C:\Users\hafsa\source\repos\OOP\obj\Debug\OOP.Form1.resources
+C:\Users\hafsa\source\repos\OOP\obj\Debug\OOP.Add_form.resources
+C:\Users\hafsa\source\repos\OOP\obj\Debug\OOP.login.resources
+C:\Users\hafsa\source\repos\OOP\obj\Debug\OOP.Delete.resources
+C:\Users\hafsa\source\repos\OOP\obj\Debug\OOP.Edit.resources
